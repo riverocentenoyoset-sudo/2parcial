@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Citas</title>
+    <link rel="stylesheet" href="estilos.css">
+    <script src="script.js"></script>
+</head>
+<body>
+
+<header><h1>Agendar Cita</h1></header>
+
+<nav>
+    <a href="index.html">Inicio</a>
+    <a href="servicios.html">Servicios</a>
+    <a href="tratamientos.html">Tratamientos</a>
+    <a href="productos.html">Productos</a>
+    <a href="nosotros.html">Nosotros</a>
+    <a href="citas.html">Citas</a>
+</nav>
+
+<div class="container">
+    <form onsubmit="enviarFormulario(event)">
+        <input type="text" id="nombre" placeholder="Nombre" required>
+        <input type="text" id="telefono" placeholder="Teléfono" required>
+        <input type="date" id="fecha" required>
+
+        <select id="servicio">
+            <option>Limpieza</option>
+            <option>Ortodoncia</option>
+            <option>Blanqueamiento</option>
+        </select>
+
+        <button type="submit">Agendar</button>
+    </form>
+</div>
+
+<footer><p>© 2026</p></footer>
+
+</body>
+</html>
