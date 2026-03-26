@@ -1,0 +1,70 @@
+body {
+    font-family: Arial;
+    margin: 0;
+    background-color: #eef7f8;
+}
+
+/* ENCABEZADO */
+header {
+    background-color: #009999;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+
+/* MENÚ */
+nav {
+    background-color: #006666;
+    text-align: center;
+    padding: 10px;
+}
+
+nav a {
+    color: white;
+    margin: 10px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: yellow;
+}
+
+/* CONTENIDO */
+.container {
+    padding: 20px;
+}
+
+img {
+    width: 300px;
+    border-radius: 10px;
+}
+
+/* PIE */
+footer {
+    background-color: #006666;
+    color: white;
+    text-align: center;
+    padding: 10px;
+}
+
+/* FORMULARIO */
+form {
+    background: white;
+    padding: 20px;
+    width: 300px;
+    margin: auto;
+    border-radius: 10px;
+}
+
+input, select, button {
+    width: 100%;
+    margin: 8px 0;
+    padding: 8px;
+}
+
+button {
+    background-color: #009999;
+    color: white;
+    border: none;
+}
